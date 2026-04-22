@@ -14,22 +14,22 @@ header {
 nav {
     background-color:green;
     color:white;
-    text-align:center;
+    text-align:none;
 }
 main {
     background-color:orange;
     color:white;
-    text-align:center;
+    text-align:none;
 }
 section {
     background-color:purple;
     color:white;
-    text-align:center;
+    text-align:none;
 }
 footer {
     background-color:pink;
     color:white;
-    text-align:center;
+    text-align:none;
 }
 /* MEDIA QUERIES */
 @media screen and (min-width:500px) {
