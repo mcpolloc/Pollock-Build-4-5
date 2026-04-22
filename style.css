@@ -1,0 +1,46 @@
+/* CSS written by Connor Pollock */
+
+/* GLOBAL STYLES (MOBILE FIRST) */
+body {
+    display:grid;
+    grid-template-columns:3fr;
+    background-color:yellow;
+}
+header {
+    background-color:blue;
+    color:white;
+    text-align:center;
+}
+nav {
+    background-color:green;
+    color:white;
+    text-align:center;
+}
+main {
+    background-color:orange;
+    color:white;
+    text-align:center;
+}
+section {
+    background-color:purple;
+    color:white;
+    text-align:center;
+}
+footer {
+    background-color:pink;
+    color:white;
+    text-align:center;
+}
+/* MEDIA QUERIES */
+@media screen and (min-width:500px) {
+    body {
+        grid-template-columns:2fr;
+        background-color:orange;
+    }
+    }
+    @media screen and (min-width:600px) {
+        body {
+            grid-template-columns:4fr;
+            background-color:burlywood;
+    }
+    }
