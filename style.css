@@ -7,29 +7,24 @@ body {
     background-color:yellow;
 }
 header {
-    background-color:blue;
     color:white;
     text-align:center;
 }
 nav {
-    background-color:green;
     color:white;
     text-align:none;
 }
 main {
-    background-color:orange;
     color:white;
-    text-align:none;
+    text-align:flex-start;
 }
 section {
-    background-color:purple;
     color:white;
-    text-align:none;
+    text-align:flex-start;
 }
 footer {
-    background-color:pink;
     color:white;
-    text-align:none;
+    text-align:flex-start;
 }
 /* MEDIA QUERIES */
 @media screen and (min-width:500px) {
